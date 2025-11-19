@@ -1,0 +1,28 @@
+neutron shielding on glass samples x=12
+c sample with 5 mm thickness
+1 1 -4.202     1 -2 -20        imp:n=1  $ sample 
+2 2 -11.34       3 -4 10 -20     imp:n=1  $ collim
+3 3 -0.001225    5 -6 -20        imp:n=1  $ detect
+4 3 -0.001225    -50 #1 #2 #3    imp:n=1  $ track
+5 0              50              imp:n=0  $ kill
+
+1 pz 1    $ sample
+2 pz 2.5  $ sample
+3 pz 4   
+4 pz 6
+5 pz 7
+6 pz 8
+10 cz 1
+20 cz 2
+50 so 25
+
+mode n
+m1 5011 0.192 8016 0.5934 14000 0.0667  83209 0.048 30000 0.06 56138 0.04
+m2 82000 1.0
+m3 7014 0.7808 8016 0.2192
+SDEF POS=0 0 0 ERG=d1 PAR=1 AXS=0 0 1 EXT=0 RAD=0 VEC=0 0 1 DIR=1
+SI1 L 1E-5 1E-4 1E-3 1E-2 1E-1  1  10  $ 10 logarithmic intervals from 1e-3 to 10 MeV
+SP1   0.14285 0.14285 0.14285 0.14285 0.14285 0.14285 0.14285 $ Equal probability for each energy level
+f4:n 3
+e4 0 5E-6 5E-5 5E-4 5E-3 5E-2 5E-1 5 5E+1
+nps 10000000
